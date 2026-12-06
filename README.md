@@ -2,7 +2,7 @@
 
 | File | What it is |
 | --- | --- |
-| `index.html` | About: introduction, experience, education, research interests |
+| `index.html` | About: introduction, research interests, experience, education |
 | `portfolio.html` | Featured Projects: four projects with links |
 | `skills.html` | Skills |
 | `css/style.css` | The one stylesheet used by all three pages |
