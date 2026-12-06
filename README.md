@@ -12,6 +12,5 @@
 ## How It Works
 
 - The three pages share one layout. The tabs under the portrait link to each page.
-- Each page fits one desktop screen, with text sizing to the screen height. On phones the pages scroll normally.
 - The footer is the same on every page, so edit it in all three files.
 - Pushing to `main` updates the live site.
